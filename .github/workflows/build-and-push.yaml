@@ -29,7 +29,7 @@ jobs:
         uses: actions/checkout@0c366fd6a839edf440554fa01a7085ccba70ac98 # main
 
       - name: Build and push the image to quay.io ${{ matrix.environment }}
-        uses: jupyterhub/repo2docker-action@92fefcbd2b46dd9716f5263a9e740cbc972f6dd9 # master
+        uses: jupyterhub/repo2docker-action@944ff9c9f79ba9a112c153d7ad3865d872810666 # master
         with:
           # Make sure username & password/token pair matches your registry credentials
           DOCKER_USERNAME: ${{ secrets.QUAY_USERNAME }}
